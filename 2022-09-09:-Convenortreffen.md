@@ -1,5 +1,4 @@
-# TOPS:
-## Kommunikationskanäle
+# Kommunikationskanäle
 
 - Discord oder Slack?
     -> [Discord](https://discord.com/), weil offen, weniger Limitationen und VK direkt mit drin
@@ -10,20 +9,20 @@
     - Ankündigung über AG-List zum Wechsel nach Discord: Slack braucht es für bestimmte Features Geld und es gibt integrierte VK
 https://ryancordell.org/teaching/classroom-discord/
 
-## Barcamp im Herbst/Winter
+# Barcamp im Herbst/Winter
 
 - Wann? Mitte Januar?
 - Programm?
 - Werbung?
 -> Wiedervorlage
 
-## Teilnehmer:innen für AG-Aktivitäten und AG-Mitgliedschaft: 
+# Teilnehmer:innen für AG-Aktivitäten und AG-Mitgliedschaft: 
 
 - Wie verhält sich das mit DHd-Mitgliedschaft?
 -> Zuständige für AGs anfragen
 - Welche Einschränkungen gibt die DHd?
 
-## Ersatz Dariah-Wiki?
+# Ersatz Dariah-Wiki?
 
 - Etherpads?
 - Open Science Framework: <https://osf.io/>?
@@ -39,7 +38,7 @@ https://ryancordell.org/teaching/classroom-discord/
     - Jonas macht einen Discord-Header: Wenn ihr mitarbeiten wollt, legt euch github acc an und teilt uns den mit, um Schreibzugriff fürs Wiki zu bekommen
     - Till migriert die Sachen aus dem Confluence nach Github
 
-## Einreichung DH23? <https://dh2023.adho.org/>: “Collaboration as opportunity”
+# Einreichung DH23? <https://dh2023.adho.org/>: “Collaboration as opportunity”
 
 - Deadline: 25.10.
 - Vorschlag von Cosima: 
