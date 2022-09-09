@@ -7,6 +7,7 @@ Ab dem 2022-09-09 gibt es neue und schlankere Kommunikationskanäle
 - Discord:
     - Chat
     - Videotelefonie
+    - die ersten 50 Mitglieder können [diesen Link](https://discord.gg/ct8sGp53Zk) benutzen
 - GitHub
     - [Wiki](https://github.com/M-L-D-H/DHd-AG/wiki/)
 - Zotero
