@@ -1,1 +1,19 @@
 Welcome to the DHd-AG wiki!
+
+# Zentrale Resources
+
+Ab dem 2022-09-09 gibt es neue und schlankere Kommunikationskanäle
+
+- Discord:
+    - Chat
+    - Videotelefonie
+- GitHub
+    - Wiki
+- Zotero
+    + gemeinsame [Bibliographie](https://www.zotero.org/groups/4583441/dhd_ag_multilingual_dh)
+- Webseite: <https://dig-hum.de/ag-multilingual-dh>
+
+- Alte Kanäle
+    + DARIAH Wiki: <https://wiki.de.dariah.eu/display/AMD>
+    + Slack: <https://app.slack.com/client/T03EKBC6K9T/C03F0T77CUR>
+
