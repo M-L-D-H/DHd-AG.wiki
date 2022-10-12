@@ -32,11 +32,12 @@ https://ryancordell.org/teaching/classroom-discord/
     - Zugriffsrechte lassen sich minutiös festlegen.
     - GitHub Organisation: <https://github.com/orgs/M-L-D-H/>
         -> <https://github.com/M-L-D-H/DHd-AG> Wiki und Codebase
+- to do:
     - [x] Jonas baut kleine Github page für die Infos
     - [x] Convenors Team (Einladung für Cosima und Jana)
     - [x] Members Team (Für alle AG Mitglieder)
-    - Jonas macht einen Discord-Header: Wenn ihr mitarbeiten wollt, legt euch github acc an und teilt uns den mit, um Schreibzugriff fürs Wiki zu bekommen
-    - Till migriert die Sachen aus dem Confluence nach Github
+    - [ ] Jonas macht einen Discord-Header: Wenn ihr mitarbeiten wollt, legt euch github acc an und teilt uns den mit, um Schreibzugriff fürs Wiki zu bekommen
+    - [ ] Till migriert die Sachen aus dem Confluence nach Github
 
 # Einreichung DH23? <https://dh2023.adho.org/>: “Collaboration as opportunity”
 
