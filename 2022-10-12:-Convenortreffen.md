@@ -12,7 +12,7 @@ TOPS:
 
 # DHd Reviews
 
-- Antworttexte bis Freitag (Cosima) / Montag (Jana, Till, Ich) fertigschreiben und querlesen, dann OK geben
+- Antworttexte bis Freitag (Cosima) / Montag (Jana, Till, Jonas) fertigschreiben und querlesen, dann OK geben
 - Till reicht ein
 - w.i.p. im Pad: https://pad.uni-hamburg.de/E2bt45kuS9u5Wgw40xpL_g#
 
