@@ -10,4 +10,5 @@
 
 # Konferenzen
 
-* [DH23](https://github.com/M-L-D-H/DHd-AG/wiki/Einreichung-DH23)
+* [DHd2023](https://github.com/M-L-D-H/DHd-AG/wiki/Einreichung-DHd2023)
+* [DH2023](https://github.com/M-L-D-H/DHd-AG/wiki/Einreichung-DH23)
