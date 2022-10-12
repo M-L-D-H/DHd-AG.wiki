@@ -1,10 +1,10 @@
 # Kommunikationskanäle
 
 - Discord oder Slack?
-    -> [Discord](https://discord.com/), weil offen, weniger Limitationen und VK direkt mit drin
+    -> [x] [Discord](https://discord.com/), weil offen, weniger Limitationen und VK direkt mit drin
 - Videokonferenzsoftware
     - BBB über GWDG / DARIAH-DE? Problem: es ist schwierig eine Gruppe zu Hosts zu machen, die den Call starten können
-    + Läuft über Discord
+    + [x] Läuft über Discord
 - To do
     - Ankündigung über AG-List zum Wechsel nach Discord: Slack braucht es für bestimmte Features Geld und es gibt integrierte VK
 https://ryancordell.org/teaching/classroom-discord/
@@ -19,7 +19,7 @@ https://ryancordell.org/teaching/classroom-discord/
 # Teilnehmer:innen für AG-Aktivitäten und AG-Mitgliedschaft: 
 
 - Wie verhält sich das mit DHd-Mitgliedschaft?
--> Zuständige für AGs anfragen
+    -> [x] Zuständige für AGs anfragen
 - Welche Einschränkungen gibt die DHd?
 
 # Ersatz Dariah-Wiki?
@@ -31,10 +31,10 @@ https://ryancordell.org/teaching/classroom-discord/
     - GitHub Wikis haben den Vorteil, dass sie als Repository heruntergeladen werden können
     - Zugriffsrechte lassen sich minutiös festlegen.
     - GitHub Organisation: <https://github.com/orgs/M-L-D-H/>
-    -> <https://github.com/M-L-D-H/DHd-AG> Wiki und Codebase
-    - Jonas baut kleine Github page für die Infos
-    - Convenors Team (Einladung für Cosima und Jana)
-    - Members Team (Für alle AG Mitglieder)
+        -> <https://github.com/M-L-D-H/DHd-AG> Wiki und Codebase
+    - [x] Jonas baut kleine Github page für die Infos
+    - [x] Convenors Team (Einladung für Cosima und Jana)
+    - [x] Members Team (Für alle AG Mitglieder)
     - Jonas macht einen Discord-Header: Wenn ihr mitarbeiten wollt, legt euch github acc an und teilt uns den mit, um Schreibzugriff fürs Wiki zu bekommen
     - Till migriert die Sachen aus dem Confluence nach Github
 
