@@ -12,7 +12,9 @@ Ab dem 2022-09-09 gibt es neue und schlankere Kommunikationskanäle
     - [Wiki](https://github.com/M-L-D-H/DHd-AG/wiki/)
 - Zotero
     + gemeinsame [Bibliographie](https://www.zotero.org/groups/4583441/dhd_ag_multilingual_dh)
-- Webseite: <https://dig-hum.de/ag-multilingual-dh>
+- Webseites:
+    - <https://dig-hum.de/ag-multilingual-dh>
+    - https://m-l-d-h.github.io/DHd-AG/
 
 - Alte Kanäle
     + DARIAH Wiki: <https://wiki.de.dariah.eu/display/AMD>
