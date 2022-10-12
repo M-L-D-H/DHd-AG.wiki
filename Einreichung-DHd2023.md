@@ -10,7 +10,7 @@ Wir haben einen Workshop für die DHd2023 eingereicht.
     + [ ] Entscheidung des Programmkomittees
 
 
-Gutachten 1
+Gutachten 1 (Annette Gerstenberg)
 ===========
 
 Beitrag der Einreichung
@@ -51,7 +51,7 @@ Der Aufruf zum vorbereitenden Einreichen von Userstories sollte in den Antragste
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 
-Gutachten 2
+Gutachten 2 (Martina Scholger)
 ===========
 
 Beitrag der Einreichung
@@ -88,7 +88,7 @@ Vor der Veröffentlichung sollte der Beitrag noch einmal korrekturgelesen werden
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
 
-Gutachten 3
+Gutachten 3 (Prof. Dr. Noah Bubenhofer)
 ===========
 
 Beitrag der Einreichung
