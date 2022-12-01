@@ -1,13 +1,13 @@
-Wir haben einen [Workshop](https://github.com/M-L-D-H/DHd-AG/DHd2023/) für die DHd2023 eingereicht.
+Wir haben einen [Workshop](https://github.com/M-L-D-H/DHd-AG/DHd2023/) für die DHd2023 eingereicht, der leider auf der Grundlage der folgenden Gutachten abgelehnt wurde.
 
 # To do
 
 - [x] Konzept
 - [x] Einreichung
-- [ ] Begutachtung
+- [x] Begutachtung
     + [x] Gutachten
-    + [ ] Unsere Reaktion auf die Gutachten
-    + [ ] Entscheidung des Programmkomittees
+    + [x] Unsere Reaktion auf die Gutachten
+    + [x] Entscheidung des Programmkomittees
 
 
 Gutachten 1 (Annette Gerstenberg)
