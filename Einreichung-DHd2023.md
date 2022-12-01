@@ -1,4 +1,4 @@
-Wir haben einen Workshop für die DHd2023 eingereicht.
+Wir haben einen [Workshop](https://github.com/M-L-D-H/DHd-AG/DHd2023/) für die DHd2023 eingereicht.
 
 # To do
 
